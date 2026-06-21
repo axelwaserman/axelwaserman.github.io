@@ -11,9 +11,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
   return (
     <article className="h-full flex flex-col p-6 rounded-[var(--radius-card)] border border-[var(--color-muted)]/20 transition-colors duration-200 ease-out hover:border-[var(--color-accent)]/40">
-      <h3 className="text-[length:var(--text-body)] font-semibold mb-1">
-        {project.name}
-      </h3>
+      <h3 className="text-[length:var(--text-body)] font-semibold mb-1">{project.name}</h3>
       {(project.language || relative) && (
         <p className="text-[length:var(--text-ui)] text-[var(--color-muted)] mb-3">
           {project.language}
