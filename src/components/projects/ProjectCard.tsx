@@ -10,8 +10,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   const description = project.description?.trim() ?? ''
 
   return (
-    <article className="group h-full flex flex-col p-6 rounded-[var(--radius-card)] border border-[var(--color-muted)]/20 transition-colors duration-200 ease-out hover:border-[var(--color-accent)]/40">
-      <h3 className="text-[length:var(--text-body)] font-semibold mb-1 transition-colors duration-200 ease-out group-hover:text-[var(--color-accent)]">
+    <article className="h-full flex flex-col p-6 rounded-[var(--radius-card)] border border-[var(--color-muted)]/20 transition-colors duration-200 ease-out hover:border-[var(--color-accent)]/40">
+      <h3 className="text-[length:var(--text-body)] font-semibold mb-1">
         {project.name}
       </h3>
       {(project.language || relative) && (
