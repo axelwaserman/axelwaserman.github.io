@@ -18,14 +18,14 @@ export default function ThanksPage() {
         <p className="mt-6 text-[length:var(--text-body)] text-[var(--color-text)]">
           I read every message and will reply soon.
         </p>
-        <p className="mt-10">
+        <div className="mt-10">
           <Link
             href="/"
-            className="text-[length:var(--text-body)] text-[var(--color-accent)] underline-offset-4 hover:underline focus:outline-2 focus:outline-[var(--color-accent)] focus:outline-offset-2"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[var(--radius-card)] border border-[var(--color-muted)]/30 bg-transparent text-[length:var(--text-ui)] font-medium text-[var(--color-muted)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] focus-visible:outline-2 focus-visible:outline-[var(--color-accent)] focus-visible:outline-offset-2 transition-[color,border-color] duration-150 ease-out"
           >
             ← Back to home
           </Link>
-        </p>
+        </div>
       </main>
     </>
   )
