@@ -16,7 +16,9 @@ export default function WorkStint({ stint, isFirst }: WorkStintProps) {
               {stint.company}
             </p>
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-              <h3 className="text-[length:var(--text-body)] font-semibold">{stint.roles[0].title}</h3>
+              <h3 className="text-[length:var(--text-body)] font-semibold">
+                {stint.roles[0].title}
+              </h3>
               <span className="text-[length:var(--text-ui)] text-[var(--color-muted)] tabular-nums">
                 {stint.roles[0].dates}
               </span>
@@ -46,7 +48,9 @@ export default function WorkStint({ stint, isFirst }: WorkStintProps) {
                   key={`${role.title}-${role.dates}`}
                   className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5"
                 >
-                  <span className="text-[length:var(--text-body)] font-medium text-[var(--color-muted)]">{role.title}</span>
+                  <span className="text-[length:var(--text-body)] font-medium text-[var(--color-muted)]">
+                    {role.title}
+                  </span>
                   <span className="text-[length:var(--text-ui)] text-[var(--color-muted)] tabular-nums">
                     {role.dates}
                   </span>
