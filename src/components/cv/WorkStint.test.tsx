@@ -26,7 +26,7 @@ describe('WorkStint', () => {
     expect(getByText('Acme Corp')).toBeTruthy()
   })
 
-  it('renders all role titles in summary', () => {
+  it('renders most-recent role title in summary and other roles in body', () => {
     const { getByText } = render(<WorkStint stint={fullStint} isFirst={true} />)
     expect(getByText('Senior Engineer')).toBeTruthy()
     expect(getByText('Engineer')).toBeTruthy()
@@ -55,5 +55,12 @@ describe('WorkStint', () => {
     const { getByText } = render(<WorkStint stint={minimalStint} isFirst={false} />)
     expect(getByText('Short gig.')).toBeTruthy()
     expect(getByText('Tiny Co')).toBeTruthy()
+  })
+
+  it('renders bold prefix for colon-prefixed bullets', () => {
+    const { container } = render(<WorkStint stint={fullStint} isFirst={true} />)
+    const strong = container.querySelector('strong')
+    expect(strong).not.toBeNull()
+    expect(strong!.textContent).toBe('Did A:')
   })
 })

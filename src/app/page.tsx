@@ -12,19 +12,19 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <hr className="border-none border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
+        <hr className="border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
         <FadeUp>
           <CV />
         </FadeUp>
-        <hr className="border-none border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
+        <hr className="border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
         <FadeUp>
           <Philosophy />
         </FadeUp>
-        <hr className="border-none border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
+        <hr className="border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
         <FadeUp>
           <Projects />
         </FadeUp>
-        <hr className="border-none border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
+        <hr className="border-t border-[var(--color-muted)]/15 mx-6 sm:mx-10 lg:mx-16" />
         <FadeUp>
           <Contact />
         </FadeUp>
