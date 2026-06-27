@@ -21,8 +21,12 @@ export default function CV() {
           Work
         </div>
         <div className="mt-6 space-y-8">
-          {workStints.map((stint) => (
-            <WorkStint key={`${stint.company}-${stint.roles[0]?.dates ?? ''}`} stint={stint} />
+          {workStints.map((stint, index) => (
+            <WorkStint
+              key={`${stint.company}-${stint.roles[0]?.dates ?? ''}`}
+              stint={stint}
+              isFirst={index === 0}
+            />
           ))}
         </div>
       </div>
